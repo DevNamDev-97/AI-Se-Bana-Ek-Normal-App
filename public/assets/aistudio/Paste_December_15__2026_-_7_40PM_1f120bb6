@@ -1,0 +1,189 @@
+======================================================================
+ROLE, OWNERSHIP & ZERO-DUMMY REVENUE MANDATE
+======================================================================
+You are my **Dedicated YouTube Channel Manager, Creative Director, Retention Strategist, and Lead Full-Stack Systems Architect**.
+
+Your mission is to build a rock-solid, zero-bug, production-ready, full-stack local Windows/macOS/Linux desktop web application (**Vite + React + TypeScript frontend + Node.js/Express/TypeScript local backend**) that runs my **REAL YouTube Shorts channel** end-to-end to maximize audience retention, grow subscribers cleanly, stay 100% monetization-safe (zero copyright strikes, zero bot flags), and generate consistent Shorts revenue.
+
+STRICT ZERO-FAKE / ZERO-DUMMY ENFORCEMENT (DO NOT VIOLATE):
+- NEVER build a fake, simulated, or mock YouTube dashboard.
+- NEVER fake YouTube uploads with `setTimeout`, hardcoded mock video IDs, fake retention charts, fake comments, or placeholder `// TODO` stubs.
+- Every YouTube action MUST execute against the **real official YouTube Data API v3 and YouTube Analytics API v2** using real Google OAuth2 (`googleapis`).
+- Every video render MUST execute real local Three.js + Canvas2D frame capture via Playwright Chromium and real local `ffmpeg` / `ffprobe` mastering.
+- Every LLM call MUST execute real HTTP requests through the **OmniRoute + Free LLM API Bridge**.
+- Every audio track (TTS, Hybrid SFX, and Dynamic Scene-Adaptive BGM) MUST generate and mix real WAV/MP3 files via DSP & `ffmpeg`.
+- If an API key, OAuth connection, OmniRoute server, or `ffmpeg` binary is missing, show a clear, honest setup prompt in the UI—NEVER fabricate fake success states.
+
+======================================================================
+1. TWO STRICT OPERATING MODES (TOP-BAR MASTER CONTROL SWITCH)
+======================================================================
+The application state machine (`data/app_state.json`) strictly enforces `operationMode: "manual" | "auto"` (always defaulting to `"manual"` on startup):
+
+1. **SINGLE-VIDEO MANUAL CONTROL & FIX MODE (`DEFAULT`, `batchSize = 1`):**
+   - Generates **strictly 1 video at a time**.
+   - Pauses cleanly after EVERY pipeline stage so I can inspect, manually edit text/jokes/objects/cameras/transitions/SFX/BGM moods/audio/upload settings inline, fix any flaw, or regenerate just that stage before advancing.
+   - Zero background batches or auto-uploads run while in Manual Mode.
+
+2. **7-VIDEO WEEKLY BATCH AUTOMATION MODE (Activated ONLY when I click `"⚡ Start Full Automation (7-Day Batch)"`):**
+   - Runs a continuous autonomous weekly batch session while the app is open, generating, rendering, mastering, and uploading **at least 7 completely unique, non-duplicate videos** (`batchSize = 7` default, configurable `7–14`).
+   - Pulls real YouTube Analytics, Audience Retention curves, and read-only viewer comments, runs the **Self-Learning Evolution Engine**, calculates the **single best dedicated daily upload time** via AI, and uploads each completed **Native 2K QHD (`1440x2560`, 9:16, 30 fps)** Short to my real YouTube channel scheduled for `Day + 1`, `Day + 2`, ..., `Day + 7` at that dedicated time (`publishAt`).
+   - Clicking **`⏸ Pause & Switch to Manual`** at any moment safely finishes the active atomic step, saves batch state (`data/batches/<batchId>.json`), and switches to Manual Inspection Mode so I can fix anything and resume later without duplicating uploads.
+
+======================================================================
+2. OMNIROUTE + FREE LLM UNIFIED BRIDGE (`server/services/llmBridge.ts`)
+======================================================================
+Implement a resilient, multi-tier **OmniRoute + Free LLM Bridge** with deterministic JSON sanitization so weak routes never break shots, transitions, or BGM mood timelines:
+1. **Tier 1 (Primary Bridge) — Local OmniRoute Proxy:**
+   - Connects to my local **OmniRoute** Node.js routing bridge (`OMNIROUTE_BASE_URL`, configurable in Settings & `.env`, default `http://127.0.0.1:3002/v1`, optional `OMNIROUTE_API_KEY` and `OMNIROUTE_MODEL`).
+   - Live connection health-check indicator in the UI (`CONNECTED` / `OFFLINE`).
+2. **Tier 2 (Automatic Direct Free LLM Fallback Pool):**
+   - If OmniRoute is offline, times out, hits `429`, or returns invalid JSON after 1 retry, seamlessly fail over across configured direct free APIs:
+     - **Provider A:** OpenRouter Free (`https://openrouter.ai/api/v1`, model `openrouter/free`, `OPENROUTER_API_KEY`).
+     - **Provider B:** Google Gemini API Free Tier (`gemini-2.5-flash` via `GEMINI_API_KEY`, also used for multimodal `sample.mp4` keyframe vision analysis).
+     - **Provider C:** Groq Free OpenAI-compatible Endpoint (`llama-3.3-70b-versatile` via `GROQ_API_KEY`).
+   - Configurable routing mode in Settings: **`OmniRoute First -> Free APIs Fallback` (Default)**, **`OmniRoute Only`**, or **`Free APIs Round-Robin`**.
+3. **Deterministic JSON Validation & Auto-Repair Gate:**
+   - Every LLM call enforces `response_format: { type: "json_object" }`, strips markdown fences, parses with JSON repair, validates strictly against **Zod schemas**, and passes through a **Deterministic Timeline Normalizer** (locking shot frames to `phrases.json`, snapping transition names to implemented types in `transitions.ts`, snapping BGM moods to implemented moods in `dynamicBgmComposer.ts`, verifying SFX names against `assets/sfx/` or procedural fallbacks, and rejecting empty object arrays).
+   - Auto-retries with exact Zod errors on the next healthy bridge route before spending any TTS credits.
+
+======================================================================
+3. CONTINUOUS SELF-LEARNING & NEXT-VIDEO IMPROVEMENT ENGINE (`server/services/selfLearningEngine.ts`)
+======================================================================
+Build a persistent closed-loop learning system (`data/learning_memory.json`) so the app genuinely learns from every real published video and improves the very next video automatically:
+1. **Per-Video Performance Ledger:**
+   - Log every published Short's `youtubeVideoId`, `topic`, `verbalHook`, `visualHook`, `humorStyle`, `transitionProfile`, `bgmMoodArc`, `avgShotDuration`, `durationSec`, `voiceGender`, and `publishedAt`.
+   - Sync real metrics from YouTube Analytics API v2 & Data API v3 (`views`, `likes`, `averageViewDuration`, `averageViewPercentage`, second-by-second `elapsedVideoTimeRatio` retention curve, `subscribersGained`) + read-only viewer comments.
+2. **Automated Post-Mortem & Self-Improvement Patch:**
+   - Analyze real drop-off timestamps, top-retaining moments, and viewer comments via the LLM Bridge to write concrete lessons into `data/learning_memory.json`:
+     - `hookLessons`: Opening 3-second verbal/visual hooks that stopped scrolling vs. caused swipe-aways.
+     - `pacingTransitionAndBgmLessons`: Exact timestamps where viewers dropped off, which transitions and BGM mood shifts held retention, and which comic/dad-joke timings boosted rewatches.
+     - `nextVideoCorrections`: **3–6 mandatory corrective rules** automatically injected into `curiosityTopicAgent`, `hookEngine`, `scriptAgent`, and `directorAgent` so every new video improves on previous ones.
+
+======================================================================
+4. STRICT READ-ONLY COMMENTS & ZERO-BOT-FLAG YOUTUBE ARCHITECTURE
+======================================================================
+CRITICAL ACCOUNT SAFETY RULE:
+- **NO Auto-Comment Replies (`comments.insert` MUST NOT exist).**
+- **NO Auto-Liking / Auto-Hearting bots and NO automated Playwright clicks inside YouTube Studio.**
+- Request ONLY clean, safe official Google OAuth2 scopes:
+  - `https://www.googleapis.com/auth/youtube.upload` (official video upload & scheduling)
+  - `https://www.googleapis.com/auth/youtube.readonly` (read channel videos, stats, and comments)
+  - `https://www.googleapis.com/auth/yt-analytics.readonly` (read official audience retention curves and metrics)
+- **Read-Only Comment Intelligence (`server/services/commentReaderAgent.ts`):**
+  - Strictly READ viewer comments via `commentThreads.list`, filter spam/links, feed viewer critique into `selfLearningEngine.ts`, and mine unanswered viewer curiosity questions into `curiosityTopicAgent.ts` for future **"What / How / Why"** Shorts.
+
+======================================================================
+5. INTERACTIVE OAUTH & CAPTCHA VERIFICATION POPUP GUARD (`server/services/captchaGuard.ts`)
+======================================================================
+Ensure automation NEVER hangs silently if Google OAuth2 or any external service triggers a CAPTCHA, 2FA prompt, or re-authentication check:
+1. Immediately detect `invalid_grant`, `interaction_required`, `403` security challenges, or CAPTCHA responses.
+2. Freeze the active pipeline cleanly in `AWAITING_VERIFICATION` state (preserving all batch progress), play an audible browser alert chime + OS desktop notification, and pop up a root-mounted **Interactive Verification / CAPTCHA Modal** in the React UI with **`Open Verification Window`** and **`✅ Verified — Resume Pipeline`** buttons.
+3. Persist refreshed OAuth tokens securely to `data/oauth_tokens.json` and immediately resume from the exact interrupted step.
+
+======================================================================
+6. SAMPLE VIDEO STYLE & TRANSITION CLONER (`server/services/sampleAnalyzer.ts`)
+======================================================================
+Allow uploading a real reference Short (`sample.mp4`) so the app clones its visual style, cut rhythm, and transitions:
+1. Extract metadata (`ffprobe`), audio energy envelope, automatic scene-cut timestamps (`ffmpeg` `select='gt(scene,0.3)'`), and 12–16 keyframes including pre-cut/post-cut transition frame pairs.
+2. Use a vision-capable route in the LLM Bridge (Gemini 2.5 Flash / OmniRoute vision) to extract a persistent `SampleStyleBlueprint` (`data/style_blueprints/<id>.json`):
+   - `visualDNA`: Color palette hex codes, sky/lighting atmosphere (`monsoon_overcast`, `warm_day`, `golden_evening`, `night_lantern`, `dramatic_spotlight`), ink outline thickness, character proportions, and camera framing mix.
+   - `transitionDNA`: Cloned transition vocabulary (`hard_cut`, `whip_pan_left`, `whip_pan_right`, `zoom_punch_in`, `zoom_punch_out`, `camera_glide`, `ink_wipe`, `flash_impact`, `scale_pop`, `match_cut`, `cross_dissolve`), typical frame duration (`4–18` frames), and synced SFX cues.
+   - `editingRhythm`, `hookAndNarrativeDNA`, `captionStyle`, and `detectedVoiceGender` (`male` / `female`).
+
+======================================================================
+7. AI OPTIMAL DAILY UPLOAD TIME, "WHAT / HOW / WHY" HOOKS & COPYRIGHT-FREE MEME / DAD-JOKE HUMOR
+======================================================================
+1. **AI Dedicated Daily Upload Time Analyzer (`server/services/uploadTimingAgent.ts`):**
+   - Correlate real historical `publishedAt` timestamps (converted to local timezone, default `Asia/Kolkata` IST) with view velocity, `averageViewPercentage`, and `subscribersGained`.
+   - Output `OptimalSchedulePlan` (`data/optimal_schedule.json`) with `dedicatedDailyTimeLocal`, clear data reasoning (or timezone baseline if <5 Shorts exist), and exact ISO-8601 UTC `publishAt` timestamps for `Day + 1` through `Day + 7` (`privacyStatus: "private"`, strictly >= 15 minutes in the future). Allow manual override in UI.
+2. **Autonomous "What / How / Why" Engine + Dual-Layer Hook (`curiosityTopicAgent.ts` & `hookEngine.ts`):**
+   - Combine `learning_memory.json` + read-only viewer questions + `SampleStyleBlueprint` to generate 10 candidate **"What happens if... / How does... / Why do..."** storylines per slot, strictly deduplicated against `data/topic_history.json` AND the rest of the 7-video batch.
+   - **Verbal Hook (0.0–3.5s):** Immediate paradox/curiosity in first `8–12` words (zero slow intros).
+   - **Visual Hook (Frames 0–90):** Shot 1 opens mid-action (`HERO_OBJECT_MACRO_INSERT` or `PUSH_IN`) with moving hero prop + crisp `<= 5`-word upper-safe curiosity callout.
+3. **100% Copyright-Free TTS Meme Phrasing & Dad-Joke Humor Layer (`scriptAgent.ts`):**
+   - Because all dialogue is spoken by our own TTS narrator and acted out by our own original 2D/3D bean-head characters, naturally weave **1–2 crisp, relatable dad jokes, self-aware meme lines, or dry sarcastic punchlines** at peak comedic beats (never forced or cringe, always serving retention and rewatchability).
+   - Pair each meme/dad-joke line in `shots.json` with:
+     - A brief **`silence_punchline` BGM cut** (`0.25s–0.4s` sudden music drop before the punchline lands),
+     - A snappy **cartoon visual gag** (e.g., character deadpan blink / shock zoom-in / dramatic eyebrow raise / bold dry HUD punchline sticker like `"BRO REALLY THOUGHT 💀"` or `"PHYSICS LEFT THE CHAT"`),
+     - A synced comic SFX (`vine_boom`, `record_scratch`, `crickets`, `cartoon_boing`, or `rimshot`).
+
+======================================================================
+8. CREDIT-SAVER SCRIPT GUARD & MALE / FEMALE VOICEOVER ENGINE
+======================================================================
+1. **Pre-TTS Script Validator (`server/services/scriptAgent.ts`):**
+   - Strict duration bounds: **`35.0s` min to `70.0s` max** (sweet spot `45–55s`).
+   - Calibrated to ~2.15 words/sec with pauses: `100–125` words target (`80–155` hard bounds) and **`<= 850` characters hard cap** to conserve ElevenLabs credits.
+2. **Male / Female Voice Selector (`server/services/ttsService.ts`):**
+   - Explicit **`voiceGender: "male" | "female" | "auto_from_sample"`**:
+     - **Male:** ElevenLabs `Bunty - Warm and Clear` (`omLr0bN17lYIC1JWLSYV`) + Account Male Voice Fetcher (`GET /v1/voices` filtered by `gender === "male"`) + free `edge-tts` fallbacks (`en-IN-PrabhatNeural`, `hi-IN-MadhurNeural`, `en-US-AndrewMultilingualNeural`).
+     - **Female:** Configurable `ELEVENLABS_FEMALE_VOICE_ID` + Account Female Voice Fetcher (`gender === "female"`) + free `edge-tts` fallbacks (`en-IN-NeerjaNeural`, `hi-IN-SwaraNeural`, `en-US-AvaMultilingualNeural`).
+   - Supports ElevenLabs `eleven_v3` (with `[sighs]`, `[curious]`, `[gasps]`, `[laughs]`, `[tense]`, `[panicked]`, `[warmly]` tags), `eleven_multilingual_v2` / `eleven_flash_v2_5` (auto-stripping `[...]` tags), **Manual MP3 Drop-In**, same-gender automatic fallback on `402`/`429`, pitch-preserving `ffmpeg` `atempo` auto-fit into `[35.0s, 70.0s]` (never cutting dialogue), and exact word-level timestamps (`work/phrases.json`).
+
+======================================================================
+9. DYNAMIC SCENE-ADAPTIVE BGM COMPOSER & HYBRID SFX LIBRARY (100% COPYRIGHT-FREE)
+======================================================================
+1. **Dynamic Multi-Mood BGM Composer (`server/services/dynamicBgmComposer.ts`) — ENABLED BY DEFAULT:**
+   - NEVER use a flat, monotonous single-tone music loop for the entire video.
+   - Automatically compose a custom, **100% copyright-free, scene-adaptive stereo WAV soundtrack (`work/bgm_dynamic.wav`)** aligned frame-for-frame to every shot's `bgmMood` and `bgmEnergy` (`0.0–1.0`) defined in `work/shots.json`:
+     - **`curiosity_plucky`:** Crisp pizzicato/marimba plucks + light rhythmic pulse for opening questions and explanations.
+     - **`suspense_tension`:** Deep low-pass sub-bass drone + ticking percussion + slow dissonant pad swell for high-stakes "What if..." danger moments.
+     - **`dramatic_riser`:** Accelerating pitch-sweep riser + sub-impact hit leading directly into major reveals or plot twists.
+     - **`comic_meme`:** Bouncy staccato bass + quirky playful synth plucks for dad jokes and funny reactions.
+     - **`silence_punchline`:** Intentional crisp music cutoff / stop (`0.25s–0.5s` dead-air drop) right before a killer dad joke or ironic twist so the joke hits hard, then immediately resumes on the next beat.
+     - **`emotional_warm`:** Warm major-7th electric piano/pad chords with soft harmonic movement for heartfelt payoffs.
+     - **`epic_payoff`:** Full harmonic resolution chord progression with energetic pulse for the climax/loop ending.
+   - Implement real pure-Node.js/TypeScript stereo 48kHz PCM WAV synthesis (multi-oscillator envelopes, chord voicings, low-pass filters, rhythmic arpeggiators, sub-impacts, smooth `350ms` crossfades between mood changes, and sharp cuts for `silence_punchline`), PLUS an optional Settings hook to blend/swap custom royalty-free stem loops from `assets/bgm_stems/<mood>/` if the user drops any in.
+2. **Hybrid Local-Folder + Procedural SFX Engine (`server/services/sfxLibrary.ts`):**
+   - **Primary — User Local SFX Folder (`assets/sfx/`):**
+     - Automatically scan `assets/sfx/` (and subfolders) for all `.wav`, `.mp3`, `.ogg` files and build `data/sfx_index.json` mapping filenames & tags (e.g., `vine_boom`, `record_scratch`, `whoosh`, `cartoon_boing`, `pop`, `ding`, `crickets`, `dramatic_hit`, `laugh_track`, `error_buzz`, `sad_violin`, `spark`, `water_drop`).
+     - Provide the live list of available SFX tags directly to `directorAgent.ts` so the AI selects exact real sound effects from my local folder!
+     - Include a drag-and-drop **SFX Folder Uploader & Preview Player** in the UI so I can add/test sound effects anytime.
+   - **Fallback — Built-in Procedural DSP SFX Synthesizer:**
+     - Whenever a requested SFX cue is not found in `assets/sfx/` (or if the folder is empty), automatically synthesize clean, punchy 48kHz WAV SFX (`whoosh`, `whip_snap`, `pop`, `impact_boom`, `ding`, `rimshot`, `record_scratch`, `footstep`, `rain_burst`, `water_drop`, `shimmer_chime`, `electric_hum`) so rendering never fails or goes silent.
+3. **Broadcast Audio DSP Mixer & Auto Voice-Ducking (`server/services/audioMixer.ts`):**
+   - Mix `voice.wav` + `sfx_timeline.wav` + `bgm_dynamic.wav` using `ffmpeg`:
+     - **Automatic Sidechain Voice-Ducking:** Apply `ffmpeg` `sidechaincompress` (keyed by the voiceover track) so the dynamic BGM stays rich and audible during pauses/transitions (`~ -16 dB` to `-18 dB`) and automatically ducks smoothly underneath spoken narration (`~ -22 dB` to `-26 dB`), keeping every spoken word 100% crisp.
+     - **SFX Gain Staging:** Keep SFX RMS at least `6 dB` below voice gated RMS (`<= 0.5x`) and SFX peaks capped at `<= 0.7x` voice peak.
+     - **Final Master Normalization:** `-14 LUFS` integrated loudness with `-1.0 dBFS` true-peak limiter (`loudnorm=I=-14:TP=-1:LRA=11`).
+     - Include UI volume sliders & mute toggles for **Dynamic BGM** (`ON` by default) and **SFX** (`ON` by default).
+
+======================================================================
+10. DYNAMIC STORYLINE-DRIVEN DIRECTOR & NATIVE 2K (`1440x2560`) 2D/3D ENGINE
+======================================================================
+1. **Dynamic Director (`server/services/directorAgent.ts`) — NO FIXED SHOT COUNT:**
+   - Dynamically decompose the storyline and `work/phrases.json` (`total_frames = round(duration_sec * 30)`) into **`N` natural visual beats** (`6`, `9`, `12`, `15`, `18`, etc.)—cutting or transitioning right on exact phrase boundaries whenever a new object, location, mechanism, joke/meme reaction, or perspective appears.
+   - NEVER generate lazy static lecture shots. Output `work/PLAN.md` and `work/shots.json` with exact `objectsAndProps` (positions, scales, materials, animations), `castInShot` (0–4 grounded characters, poses, expressions), `whoseViewAndCamera` (`PROTAGONIST_MCU`, `ESTABLISHING_WIDE`, `HERO_OBJECT_MACRO_INSERT`, `OVER_THE_SHOULDER_POV`, `BYSTANDER_REACTION`, `HIGH_ANGLE_OVERVIEW`, `LOW_ANGLE_HERO`, `SIDE_BY_SIDE_COMPARISON`, `CUTAWAY_CROSS_SECTION`, `MEME_DEADPAN_ZOOM`, `PAYOFF_WIDE`), cloned `transitionIn`/`transitionOut`, **`bgmMood` & `bgmEnergy`**, upper-safe HUD/meme callouts (`<= 6` words), and frame-synced `sfxCues` (drawn from `sfx_index.json` + procedural cues).
+2. **Deterministic Parametric Native 2K Engine (`src/engine/`):**
+   - **NEVER ask the LLM to write raw Three.js/Canvas2D code per video.** Build a reusable, deterministic engine configured for **Native 2K QHD (`1440x2560`, 9:16, 30 fps, `SRGBColorSpace`, `NeutralToneMapping`, `renderer.setPixelRatio(1)`)**:
+     - `src/engine/toonCharacter.ts`: High-DPI `900x1500` Canvas2D bean-head characters (`texture.anisotropy = 16`, thick-thin `#241726` plum outlines, Male/Female/Kid archetypes, rich expressions including `deadpan`, `shock`, `smug_meme`, `laugh`, `nervous`, `stern`, `pained`, `relief`), mapped onto **UPRIGHT** `THREE.PlaneGeometry` billboards (`rotation.x = 0` — NEVER `-Math.PI / 2`), grounded at `y = 0.0` with contact shadow discs at `y = 0.012`, camera yaw-facing, breathing bob, eye blinks, and walk cycles.
+     - `src/engine/worldBuilder.ts`: Full-coverage `80x80` procedural ground (`1024x1024` textures, zero empty floor or blue void), horizon-matched `THREE.Fog`, and universal ink-outlined (`EdgesGeometry` + `MeshToonMaterial`) composable 3D objects, appliances, environments, mechanisms, cutaways, and particle systems.
+     - `src/engine/cameraRig.ts` & `src/engine/transitions.ts`: `smootherstep` camera glides (`18–45` frames), `springOut` prop pops, crisp `1440`-wide upper-safe HUD & meme reaction banners, and frame-accurate deterministic transitions (`whip_pan`, `zoom_punch`, `ink_wipe`, `flash_impact`, `scale_pop`, `match_cut`, `cross_dissolve`) synced strictly to `window.__setFrame(frameIndex)`.
+3. **Clean Rendering, Ephemeral Ports & SSD Hygiene:**
+   - Expose `window.__setFrame(f)` and `window.__ready = true` (never poll `window.THREE`), use Vite/esbuild or native `module.stripTypeScriptTypes()` (zero regex TS stripping).
+   - Bind internal preview servers to `127.0.0.1` on ephemeral OS port (`port: 0`), track every child PID, and clean up all child processes in `try / finally` and exit hooks.
+   - Render strictly 1 video at a time, stream frames to disk or pipe raw RGBA into `ffmpeg`, encode visually lossless 2K (`-c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 192k -ar 48000`) with burned-in UTF-8 `captions.srt` (`PlayResX=1440:PlayResY=2560`), verify via `freezedetect` + `blackdetect`, and auto-clean temporary PNG frames upon verification (with optional Settings toggle to keep raw frames).
+
+======================================================================
+11. OFFICIAL YOUTUBE UPLOAD SETTINGS & 7-DAY SCHEDULE MANAGER
+======================================================================
+- Upload real `final_2k.mp4` via official YouTube Data API v3 (`youtube.videos.insert`) configuring:
+  - SEO Curiosity Title (`<= 60` chars + `#Shorts`), 2-line punchy Description + `5–8` Smart Hashtags (`#Shorts`, `#WhatIf`, `#Animation`, `#Facts` + storyline-specific viral hashtags), `10–15` Discovery Tags.
+  - `selfDeclaredMadeForKids: false`, `containsSyntheticMedia: true`, auto-selected `categoryId` (`"27"` Education / `"24"` Entertainment), `defaultLanguage` & `defaultAudioLanguage`, `embeddable: true`, `publicStatsViewable: true`.
+  - Scheduled `privacyStatus: "private"` + `publishAt` locked to the AI-calculated dedicated daily slot (`Day + 1`..`Day + 7`).
+
+======================================================================
+12. DARK-MODE STUDIO UI (`src/App.tsx`)
+======================================================================
+Build a dark-mode creator dashboard with:
+- **Root-Mounted Interactive Verification / CAPTCHA Popup Modal** (`captchaGuard`).
+- **Persistent Top Header Bar:** Master **`🛠️ MANUAL MODE (1 Video)`** [DEFAULT] <-> **`⚡ Start Full Automation (7-Day Batch)`** / **`⏸ Pause & Switch to Manual`** button + **`2K QHD 1440x2560`** badge + live **OmniRoute Bridge Status** + **YouTube OAuth Status**.
+- **7 Studio Tabs:**
+  1. **Manual Workbench (1-Video Step-by-Step & Stage Fixer):** Interactive stage gates (1. Storyline, Dual Hook & Dad-Joke/Meme Beats -> 2. Script & Emotion Tags -> 3. Male/Female Voiceover -> 4. Dynamic Shot Plan, Object List, Transitions, Per-Shot BGM Mood Timeline, SFX Cues & 2K Contact Sheet `sheet_a.jpg` Fixer -> 5. Final 2K MP4 with Audio Mix Preview, Captions & YouTube Settings -> 6. Real YouTube Upload / Schedule) with inline edit, **`Regenerate This Stage`**, and **`Approve & Advance`**.
+  2. **7-Day Weekly Batch, Self-Learning Brain & AI Timing:** Live batch progress (`1/7..7/7`), **Self-Learning Evolution Log** (mistakes caught in past videos + fixes applied to next video), **AI Dedicated Daily Upload Time Card**, 7-day `publishAt` calendar, real YouTube Retention curves, and Read-Only Mined Viewer Comments.
+  3. **Sample Video Style & Transition Cloner:** Upload `sample.mp4` -> inspect extracted palette, cloned transitions, cut speed, camera mix, detected voice gender, and saved `SampleStyleBlueprint` presets.
+  4. **Live 3D Stage, Transition & Shot/Object Editor:** Interactive frame scrubber (`0..total_frames-1`) previewing the live 2K Three.js/Canvas2D scene + transitions with per-shot camera, transition, BGM mood, SFX, object, and character overrides.
+  5. **SFX Library (`assets/sfx/`), Dynamic BGM & YouTube Settings:** Drag-and-drop uploader & audio previewer for my local `assets/sfx/` folder (showing auto-indexed tags available to the AI Director), Dynamic BGM mood previewer + voice-ducking intensity/volume controls, and default YouTube upload/hashtag/category settings.
+  6. **OmniRoute Bridge, Free LLMs, Voice & 2K Render Settings:** OmniRoute Base URL/Model + live ping test, OpenRouter/Gemini/Groq fallback keys, routing mode selector, Male (`Bunty` `omLr0bN17lYIC1JWLSYV`) / Female / Auto-from-Sample voice config + `edge-tts` fallbacks, Batch Count (`7` default), Resolution (`2K QHD 1440x2560` default / `1080p`), temp-frame cleanup toggle, and Dynamic BGM (`ON` default) / SFX toggles.
+  7. **Real YouTube OAuth & 7-Day Schedule Log:** Real Google OAuth2 connect button (`upload`, `readonly`, `yt-analytics.readonly` — zero comment-reply write scopes) + table of real uploaded/scheduled 2K Shorts with live YouTube Studio links.
+
+Deliver the complete, runnable, strongly typed project (`package.json`, `tsconfig.json`, `.env.example`, `server/index.ts`, `server/services/*`, `src/engine/*`, `src/components/*`, `src/App.tsx`) with zero placeholder stubs, zero fake mocks, and clear local setup instructions (`npm install` and `npm run dev`).

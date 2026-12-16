@@ -1,0 +1,737 @@
+{
+  "durationSec": 38.06,
+  "fps": 30,
+  "totalFrames": 1142,
+  "voiceProvider": "cartesia_primary:sonic-3",
+  "voiceGender": "male",
+  "voiceName": "Skylar - Friendly Guide",
+  "audioFile": "work/voice.wav",
+  "ttsStatusBadge": "Synthesized via Cartesia (Primary Key) • Skylar - Friendly Guide",
+  "phrases": [
+    {
+      "index": 0,
+      "text": "Airports secretly stretch your walk to mute your complaints.",
+      "startSec": 0,
+      "endSec": 3.215,
+      "startFrame": 0,
+      "endFrame": 96,
+      "words": [
+        {
+          "word": "Airports",
+          "startSec": 0,
+          "endSec": 0.495
+        },
+        {
+          "word": "secretly",
+          "startSec": 0.495,
+          "endSec": 0.989
+        },
+        {
+          "word": "stretch",
+          "startSec": 0.989,
+          "endSec": 1.422
+        },
+        {
+          "word": "your",
+          "startSec": 1.422,
+          "endSec": 1.669
+        },
+        {
+          "word": "walk",
+          "startSec": 1.669,
+          "endSec": 1.917
+        },
+        {
+          "word": "to",
+          "startSec": 1.917,
+          "endSec": 2.04
+        },
+        {
+          "word": "mute",
+          "startSec": 2.04,
+          "endSec": 2.288
+        },
+        {
+          "word": "your",
+          "startSec": 2.288,
+          "endSec": 2.535
+        },
+        {
+          "word": "complaints.",
+          "startSec": 2.535,
+          "endSec": 3.215
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "That giant loop isn't bad design.",
+      "startSec": 3.215,
+      "endSec": 5.03,
+      "startFrame": 96,
+      "endFrame": 151,
+      "words": [
+        {
+          "word": "That",
+          "startSec": 3.215,
+          "endSec": 3.474
+        },
+        {
+          "word": "giant",
+          "startSec": 3.474,
+          "endSec": 3.798
+        },
+        {
+          "word": "loop",
+          "startSec": 3.798,
+          "endSec": 4.058
+        },
+        {
+          "word": "isn't",
+          "startSec": 4.058,
+          "endSec": 4.382
+        },
+        {
+          "word": "bad",
+          "startSec": 4.382,
+          "endSec": 4.576
+        },
+        {
+          "word": "design.",
+          "startSec": 4.576,
+          "endSec": 5.03
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "It's a psychological cooldown.",
+      "startSec": 5.03,
+      "endSec": 6.689,
+      "startFrame": 151,
+      "endFrame": 201,
+      "words": [
+        {
+          "word": "It's",
+          "startSec": 5.03,
+          "endSec": 5.267
+        },
+        {
+          "word": "a",
+          "startSec": 5.267,
+          "endSec": 5.386
+        },
+        {
+          "word": "psychological",
+          "startSec": 5.386,
+          "endSec": 6.156
+        },
+        {
+          "word": "cooldown.",
+          "startSec": 6.156,
+          "endSec": 6.689
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "After a cramped flight, you're tired, hungry,",
+      "startSec": 6.689,
+      "endSec": 9.126,
+      "startFrame": 201,
+      "endFrame": 274,
+      "words": [
+        {
+          "word": "After",
+          "startSec": 6.689,
+          "endSec": 6.994
+        },
+        {
+          "word": "a",
+          "startSec": 6.994,
+          "endSec": 7.115
+        },
+        {
+          "word": "cramped",
+          "startSec": 7.115,
+          "endSec": 7.542
+        },
+        {
+          "word": "flight,",
+          "startSec": 7.542,
+          "endSec": 7.968
+        },
+        {
+          "word": "you're",
+          "startSec": 7.968,
+          "endSec": 8.334
+        },
+        {
+          "word": "tired,",
+          "startSec": 8.334,
+          "endSec": 8.7
+        },
+        {
+          "word": "hungry,",
+          "startSec": 8.7,
+          "endSec": 9.126
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "and one delayed snack away from exploding.",
+      "startSec": 9.126,
+      "endSec": 11.408,
+      "startFrame": 274,
+      "endFrame": 342,
+      "words": [
+        {
+          "word": "and",
+          "startSec": 9.126,
+          "endSec": 9.316
+        },
+        {
+          "word": "one",
+          "startSec": 9.316,
+          "endSec": 9.506
+        },
+        {
+          "word": "delayed",
+          "startSec": 9.506,
+          "endSec": 9.95
+        },
+        {
+          "word": "snack",
+          "startSec": 9.95,
+          "endSec": 10.267
+        },
+        {
+          "word": "away",
+          "startSec": 10.267,
+          "endSec": 10.521
+        },
+        {
+          "word": "from",
+          "startSec": 10.521,
+          "endSec": 10.774
+        },
+        {
+          "word": "exploding.",
+          "startSec": 10.774,
+          "endSec": 11.408
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "So airports force a long, winding walk",
+      "startSec": 11.408,
+      "endSec": 13.482,
+      "startFrame": 342,
+      "endFrame": 404,
+      "words": [
+        {
+          "word": "So",
+          "startSec": 11.408,
+          "endSec": 11.534
+        },
+        {
+          "word": "airports",
+          "startSec": 11.534,
+          "endSec": 12.036
+        },
+        {
+          "word": "force",
+          "startSec": 12.036,
+          "endSec": 12.351
+        },
+        {
+          "word": "a",
+          "startSec": 12.351,
+          "endSec": 12.476
+        },
+        {
+          "word": "long,",
+          "startSec": 12.476,
+          "endSec": 12.791
+        },
+        {
+          "word": "winding",
+          "startSec": 12.791,
+          "endSec": 13.231
+        },
+        {
+          "word": "walk",
+          "startSec": 13.231,
+          "endSec": 13.482
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "past shops, signs, and bright distractions.",
+      "startSec": 13.482,
+      "endSec": 15.815,
+      "startFrame": 404,
+      "endFrame": 474,
+      "words": [
+        {
+          "word": "past",
+          "startSec": 13.482,
+          "endSec": 13.728
+        },
+        {
+          "word": "shops,",
+          "startSec": 13.728,
+          "endSec": 14.096
+        },
+        {
+          "word": "signs,",
+          "startSec": 14.096,
+          "endSec": 14.464
+        },
+        {
+          "word": "and",
+          "startSec": 14.464,
+          "endSec": 14.648
+        },
+        {
+          "word": "bright",
+          "startSec": 14.648,
+          "endSec": 15.017
+        },
+        {
+          "word": "distractions.",
+          "startSec": 15.017,
+          "endSec": 15.815
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Your brain cools down while your wallet heats up.",
+      "startSec": 15.815,
+      "endSec": 18.46,
+      "startFrame": 474,
+      "endFrame": 554,
+      "words": [
+        {
+          "word": "Your",
+          "startSec": 15.815,
+          "endSec": 16.073
+        },
+        {
+          "word": "brain",
+          "startSec": 16.073,
+          "endSec": 16.396
+        },
+        {
+          "word": "cools",
+          "startSec": 16.396,
+          "endSec": 16.718
+        },
+        {
+          "word": "down",
+          "startSec": 16.718,
+          "endSec": 16.976
+        },
+        {
+          "word": "while",
+          "startSec": 16.976,
+          "endSec": 17.299
+        },
+        {
+          "word": "your",
+          "startSec": 17.299,
+          "endSec": 17.557
+        },
+        {
+          "word": "wallet",
+          "startSec": 17.557,
+          "endSec": 17.944
+        },
+        {
+          "word": "heats",
+          "startSec": 17.944,
+          "endSec": 18.266
+        },
+        {
+          "word": "up.",
+          "startSec": 18.266,
+          "endSec": 18.46
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Meanwhile, downstairs, your luggage is still being unloaded, sorted, and judged.",
+      "startSec": 18.46,
+      "endSec": 22.712,
+      "startFrame": 554,
+      "endFrame": 681,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "startSec": 18.46,
+          "endSec": 19.067
+        },
+        {
+          "word": "downstairs,",
+          "startSec": 19.067,
+          "endSec": 19.736
+        },
+        {
+          "word": "your",
+          "startSec": 19.736,
+          "endSec": 19.979
+        },
+        {
+          "word": "luggage",
+          "startSec": 19.979,
+          "endSec": 20.404
+        },
+        {
+          "word": "is",
+          "startSec": 20.404,
+          "endSec": 20.525
+        },
+        {
+          "word": "still",
+          "startSec": 20.525,
+          "endSec": 20.829
+        },
+        {
+          "word": "being",
+          "startSec": 20.829,
+          "endSec": 21.133
+        },
+        {
+          "word": "unloaded,",
+          "startSec": 21.133,
+          "endSec": 21.679
+        },
+        {
+          "word": "sorted,",
+          "startSec": 21.679,
+          "endSec": 22.105
+        },
+        {
+          "word": "and",
+          "startSec": 22.105,
+          "endSec": 22.287
+        },
+        {
+          "word": "judged.",
+          "startSec": 22.287,
+          "endSec": 22.712
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "If you arrived instantly, you'd just stand angry at an empty carousel.",
+      "startSec": 22.712,
+      "endSec": 26.445,
+      "startFrame": 681,
+      "endFrame": 793,
+      "words": [
+        {
+          "word": "If",
+          "startSec": 22.712,
+          "endSec": 22.839
+        },
+        {
+          "word": "you",
+          "startSec": 22.839,
+          "endSec": 23.028
+        },
+        {
+          "word": "arrived",
+          "startSec": 23.028,
+          "endSec": 23.471
+        },
+        {
+          "word": "instantly,",
+          "startSec": 23.471,
+          "endSec": 24.104
+        },
+        {
+          "word": "you'd",
+          "startSec": 24.104,
+          "endSec": 24.42
+        },
+        {
+          "word": "just",
+          "startSec": 24.42,
+          "endSec": 24.673
+        },
+        {
+          "word": "stand",
+          "startSec": 24.673,
+          "endSec": 24.99
+        },
+        {
+          "word": "angry",
+          "startSec": 24.99,
+          "endSec": 25.306
+        },
+        {
+          "word": "at",
+          "startSec": 25.306,
+          "endSec": 25.433
+        },
+        {
+          "word": "an",
+          "startSec": 25.433,
+          "endSec": 25.559
+        },
+        {
+          "word": "empty",
+          "startSec": 25.559,
+          "endSec": 25.876
+        },
+        {
+          "word": "carousel.",
+          "startSec": 25.876,
+          "endSec": 26.445
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "The loop syncs your arrival with your",
+      "startSec": 26.445,
+      "endSec": 28.468,
+      "startFrame": 793,
+      "endFrame": 854,
+      "words": [
+        {
+          "word": "The",
+          "startSec": 26.445,
+          "endSec": 26.641
+        },
+        {
+          "word": "loop",
+          "startSec": 26.641,
+          "endSec": 26.902
+        },
+        {
+          "word": "syncs",
+          "startSec": 26.902,
+          "endSec": 27.228
+        },
+        {
+          "word": "your",
+          "startSec": 27.228,
+          "endSec": 27.489
+        },
+        {
+          "word": "arrival",
+          "startSec": 27.489,
+          "endSec": 27.946
+        },
+        {
+          "word": "with",
+          "startSec": 27.946,
+          "endSec": 28.207
+        },
+        {
+          "word": "your",
+          "startSec": 28.207,
+          "endSec": 28.468
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "bag, and spreads crowds so nobody stampedes.",
+      "startSec": 28.468,
+      "endSec": 30.853,
+      "startFrame": 854,
+      "endFrame": 926,
+      "words": [
+        {
+          "word": "bag,",
+          "startSec": 28.468,
+          "endSec": 28.719
+        },
+        {
+          "word": "and",
+          "startSec": 28.719,
+          "endSec": 28.907
+        },
+        {
+          "word": "spreads",
+          "startSec": 28.907,
+          "endSec": 29.347
+        },
+        {
+          "word": "crowds",
+          "startSec": 29.347,
+          "endSec": 29.723
+        },
+        {
+          "word": "so",
+          "startSec": 29.723,
+          "endSec": 29.849
+        },
+        {
+          "word": "nobody",
+          "startSec": 29.849,
+          "endSec": 30.225
+        },
+        {
+          "word": "stampedes.",
+          "startSec": 30.225,
+          "endSec": 30.853
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Your luggage isn't slow, your cardio just got upgraded for free.",
+      "startSec": 30.853,
+      "endSec": 34.275,
+      "startFrame": 926,
+      "endFrame": 1028,
+      "words": [
+        {
+          "word": "Your",
+          "startSec": 30.853,
+          "endSec": 31.106
+        },
+        {
+          "word": "luggage",
+          "startSec": 31.106,
+          "endSec": 31.55
+        },
+        {
+          "word": "isn't",
+          "startSec": 31.55,
+          "endSec": 31.867
+        },
+        {
+          "word": "slow,",
+          "startSec": 31.867,
+          "endSec": 32.184
+        },
+        {
+          "word": "your",
+          "startSec": 32.184,
+          "endSec": 32.437
+        },
+        {
+          "word": "cardio",
+          "startSec": 32.437,
+          "endSec": 32.817
+        },
+        {
+          "word": "just",
+          "startSec": 32.817,
+          "endSec": 33.071
+        },
+        {
+          "word": "got",
+          "startSec": 33.071,
+          "endSec": 33.261
+        },
+        {
+          "word": "upgraded",
+          "startSec": 33.261,
+          "endSec": 33.768
+        },
+        {
+          "word": "for",
+          "startSec": 33.768,
+          "endSec": 33.958
+        },
+        {
+          "word": "free.",
+          "startSec": 33.958,
+          "endSec": 34.275
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "So next time you loop, smile...",
+      "startSec": 34.275,
+      "endSec": 35.986,
+      "startFrame": 1028,
+      "endFrame": 1080,
+      "words": [
+        {
+          "word": "So",
+          "startSec": 34.275,
+          "endSec": 34.407
+        },
+        {
+          "word": "next",
+          "startSec": 34.407,
+          "endSec": 34.67
+        },
+        {
+          "word": "time",
+          "startSec": 34.67,
+          "endSec": 34.933
+        },
+        {
+          "word": "you",
+          "startSec": 34.933,
+          "endSec": 35.131
+        },
+        {
+          "word": "loop,",
+          "startSec": 35.131,
+          "endSec": 35.46
+        },
+        {
+          "word": "smile...",
+          "startSec": 35.46,
+          "endSec": 35.986
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "you're not lost, you're being managed.",
+      "startSec": 35.986,
+      "endSec": 38.06,
+      "startFrame": 1080,
+      "endFrame": 1142,
+      "words": [
+        {
+          "word": "you're",
+          "startSec": 35.986,
+          "endSec": 36.363
+        },
+        {
+          "word": "not",
+          "startSec": 36.363,
+          "endSec": 36.552
+        },
+        {
+          "word": "lost,",
+          "startSec": 36.552,
+          "endSec": 36.866
+        },
+        {
+          "word": "you're",
+          "startSec": 36.866,
+          "endSec": 37.243
+        },
+        {
+          "word": "being",
+          "startSec": 37.243,
+          "endSec": 37.557
+        },
+        {
+          "word": "managed.",
+          "startSec": 37.557,
+          "endSec": 38.06
+        }
+      ]
+    }
+  ]
+}

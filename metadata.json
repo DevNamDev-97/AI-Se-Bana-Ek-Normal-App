@@ -1,0 +1,6 @@
+{
+  "name": "ShortsForge 2K Studio",
+  "description": "End-to-end YouTube Shorts production workbench with OmniRoute + Free LLM Bridge, Self-Learning Analytics Engine, Native 2K 2D/3D Toon Renderer, Dynamic Scene-Adaptive BGM, Hybrid SFX DSP, and Official YouTube Data & Analytics API integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

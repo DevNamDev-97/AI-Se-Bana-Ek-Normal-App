@@ -1,0 +1,62 @@
+{
+  "operationMode": "manual",
+  "batchSize": 1,
+  "pipelineState": "IDLE",
+  "verification": {
+    "active": false
+  },
+  "settings": {
+    "omnirouteBaseUrl": "http://0.0.0.0:20128/v1",
+    "omnirouteModel": "mmcode/MiniMax-M3",
+    "routingMode": "omniroute_first",
+    "ttsProvider": "edge_tts",
+    "ttsProviderLockedByUser": false,
+    "voiceGender": "male",
+    "elevenLabsMaleVoiceId": "omLr0bN17lYIC1JWLSYV",
+    "elevenLabsFemaleVoiceId": "vYENaCJHl4vFKNDYPr8y",
+    "elevenLabsModelId": "eleven_v3",
+    "edgeTtsMaleVoice": "en-US-EmmaMultilingualNeural",
+    "edgeTtsFemaleVoice": "en-US-EmmaMultilingualNeural",
+    "batchSize": 7,
+    "resolution": "2k_1440x2560",
+    "renderFps": 30,
+    "keepRawFrames": false,
+    "dynamicBgmEnabled": true,
+    "sfxEnabled": true,
+    "bgmVolumeDb": -17,
+    "sfxVolumeDb": -7,
+    "duckingThreshold": 0.04,
+    "duckingRatio": 5,
+    "timezone": "Asia/Kolkata",
+    "defaultCategoryId": "27",
+    "defaultLanguage": "en",
+    "defaultHashtags": [
+      "#Shorts",
+      "#WhatIf",
+      "#Animation",
+      "#Facts",
+      "#Curiosity"
+    ],
+    "activeStyleBlueprintId": "style_mxovi0j3"
+  },
+  "currentProject": {
+    "projectId": "short_mxpj2xxs",
+    "createdAt": "2026-12-16T02:45:31.600Z",
+    "currentStage": 1,
+    "stageStatus": {
+      "1": "idle",
+      "2": "idle",
+      "3": "idle",
+      "4": "idle",
+      "5": "idle",
+      "6": "idle"
+    },
+    "candidates": [],
+    "selectedCandidate": null,
+    "scriptDraft": null,
+    "phrases": null,
+    "shotPlan": null
+  },
+  "activeBatchId": null,
+  "lastUpdatedAt": "2026-12-16T02:45:31.600Z"
+}

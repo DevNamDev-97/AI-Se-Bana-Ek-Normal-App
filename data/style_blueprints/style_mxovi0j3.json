@@ -1,0 +1,88 @@
+{
+  "id": "style_mxovi0j3",
+  "name": "Sample_Video_2_e7f32251.mp4",
+  "sourceVideoPath": "/app/applet/public/assets/aistudio/Sample_Video_2_e7f32251.mp4",
+  "createdAt": "2026-12-15T15:49:03.168Z",
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 73.259,
+    "fps": 30,
+    "audioCodec": "aac",
+    "videoCodec": "h264",
+    "avgRmsDb": -16.9,
+    "detectedSceneCuts": [
+      21.93
+    ],
+    "keyframes": [
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_01.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_02.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_03.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_04.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_05.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_06.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_07.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_08.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_09.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_10.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_11.jpg",
+      "/api/samples/keyframes/keyframes_style_mxovi0j3/kf_12.jpg"
+    ]
+  },
+  "visualDNA": {
+    "paletteHex": [
+      "#3A9FE8",
+      "#F2C94C",
+      "#C98A4B",
+      "#B8322A",
+      "#F5E6C8"
+    ],
+    "skyTopHex": "#379BE8",
+    "skyHorizonHex": "#CDEFFF",
+    "inkOutlineHex": "#1F1A16",
+    "inkThicknessPx": 8,
+    "atmosphere": "warm_day",
+    "characterProportions": "Expressive 2D/3D cel-shaded cartoon characters with large appealing oval glossy eyes, smooth blinking eyelids, sculpted eyebrows, rosy cheeks, modern hoodies/blazers with proper sleeved arms and rounded hands, tapered pants with sneakers, thick dark ink outlines, composited upright on vibrant cel-shaded 3D worlds",
+    "cameraFramingMix": [
+      "ESTABLISHING_WIDE",
+      "HIGH_ANGLE_OVERVIEW",
+      "PROTAGONIST_MCU",
+      "TWO_SHOT_MCU",
+      "HERO_OBJECT_MACRO_INSERT",
+      "SIDE_BY_SIDE_COMPARISON",
+      "MEME_DEADPAN_ZOOM"
+    ]
+  },
+  "transitionDNA": {
+    "primaryTransitions": [
+      "hard_cut",
+      "camera_glide",
+      "whip_pan_left",
+      "zoom_punch_in",
+      "zoom_punch_out"
+    ],
+    "typicalFrameDuration": 10,
+    "syncedSfxCues": [
+      "whoosh",
+      "pop",
+      "ding",
+      "vine_boom"
+    ]
+  },
+  "editingRhythm": {
+    "avgShotDurationSec": 3.4,
+    "cutsPerMinute": 17,
+    "pacingNotes": "Fast visual escalation with a new scene or camera angle every 2.5-4.0 seconds; mix hero-prop macro inserts, side-by-side comparisons, and expressive character reaction cuts punctuated by whip pans, zoom punches, and bold word-highlighted captions"
+  },
+  "hookAndNarrativeDNA": {
+    "openingHookPattern": "Immediate visual paradox in frame 1 showing the literal story object/problem in dramatic macro focus paired with a punchy curiosity question",
+    "storyArcStructure": "Paradox hook -> 3 escalating visual cause-and-effect beats showing each narrated concept literally -> surprising hidden mechanism reveal -> dry comedic twist payoff",
+    "payoffStyle": "Escalating scale payoff: macro hero prop insert pulls back to wide reveal, then hard-cuts to a deadpan or pained comedic reaction punchline"
+  },
+  "captionStyle": {
+    "fontName": "Bold Sans-Serif",
+    "position": "lower-center safe zone",
+    "outlineStyle": "bold white fill with active spoken word popped in bright yellow, thick dark ink outline, and crisp shadow"
+  },
+  "detectedVoiceGender": "male"
+}

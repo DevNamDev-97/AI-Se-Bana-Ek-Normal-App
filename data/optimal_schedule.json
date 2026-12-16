@@ -1,0 +1,52 @@
+{
+  "updatedAt": "2026-12-15T15:53:14.736Z",
+  "timezone": "Asia/Kolkata",
+  "dedicatedDailyTimeLocal": "19:30",
+  "dataBacked": false,
+  "sampleVideoCount": 0,
+  "reasoning": "Fewer than 5 historical Shorts synced (0 available). Using IST peak evening Shorts discovery baseline (19:30 Asia/Kolkata) until 5+ published videos provide real YouTube Analytics retention & velocity data.",
+  "next7DaySlots": [
+    {
+      "dayOffset": 1,
+      "localDateLabel": "2026-12-16",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-16T14:00:00.000Z"
+    },
+    {
+      "dayOffset": 2,
+      "localDateLabel": "2026-12-17",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "dayOffset": 3,
+      "localDateLabel": "2026-12-18",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-18T14:00:00.000Z"
+    },
+    {
+      "dayOffset": 4,
+      "localDateLabel": "2026-12-19",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "dayOffset": 5,
+      "localDateLabel": "2026-12-20",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-20T14:00:00.000Z"
+    },
+    {
+      "dayOffset": 6,
+      "localDateLabel": "2026-12-21",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "dayOffset": 7,
+      "localDateLabel": "2026-12-22",
+      "localTime": "19:30",
+      "publishAtIsoUtc": "2026-12-22T14:00:00.000Z"
+    }
+  ]
+}

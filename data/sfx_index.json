@@ -1,0 +1,110 @@
+{
+  "updatedAt": "2026-12-16T04:09:36.088Z",
+  "entries": [
+    {
+      "name": "whoosh",
+      "tag": "whoosh",
+      "filename": "whoosh.wav (DSP)",
+      "relativePath": "procedural:whoosh",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "whip_snap",
+      "tag": "whip_snap",
+      "filename": "whip_snap.wav (DSP)",
+      "relativePath": "procedural:whip_snap",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "pop",
+      "tag": "pop",
+      "filename": "pop.wav (DSP)",
+      "relativePath": "procedural:pop",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "impact_boom",
+      "tag": "impact_boom",
+      "filename": "impact_boom.wav (DSP)",
+      "relativePath": "procedural:impact_boom",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "vine_boom",
+      "tag": "vine_boom",
+      "filename": "vine_boom.wav (DSP)",
+      "relativePath": "procedural:vine_boom",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "ding",
+      "tag": "ding",
+      "filename": "ding.wav (DSP)",
+      "relativePath": "procedural:ding",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "rimshot",
+      "tag": "rimshot",
+      "filename": "rimshot.wav (DSP)",
+      "relativePath": "procedural:rimshot",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "record_scratch",
+      "tag": "record_scratch",
+      "filename": "record_scratch.wav (DSP)",
+      "relativePath": "procedural:record_scratch",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "crickets",
+      "tag": "crickets",
+      "filename": "crickets.wav (DSP)",
+      "relativePath": "procedural:crickets",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "cartoon_boing",
+      "tag": "cartoon_boing",
+      "filename": "cartoon_boing.wav (DSP)",
+      "relativePath": "procedural:cartoon_boing",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "footstep",
+      "tag": "footstep",
+      "filename": "footstep.wav (DSP)",
+      "relativePath": "procedural:footstep",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "rain_burst",
+      "tag": "rain_burst",
+      "filename": "rain_burst.wav (DSP)",
+      "relativePath": "procedural:rain_burst",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "water_drop",
+      "tag": "water_drop",
+      "filename": "water_drop.wav (DSP)",
+      "relativePath": "procedural:water_drop",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "shimmer_chime",
+      "tag": "shimmer_chime",
+      "filename": "shimmer_chime.wav (DSP)",
+      "relativePath": "procedural:shimmer_chime",
+      "source": "procedural_fallback"
+    },
+    {
+      "name": "electric_hum",
+      "tag": "electric_hum",
+      "filename": "electric_hum.wav (DSP)",
+      "relativePath": "procedural:electric_hum",
+      "source": "procedural_fallback"
+    }
+  ]
+}

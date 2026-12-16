@@ -1,0 +1,946 @@
+{
+  "title": "Why Airports Make You Walk So Far?! #Shorts",
+  "fps": 30,
+  "width": 1440,
+  "height": 2560,
+  "totalFrames": 1142,
+  "palette": {
+    "skyTop": "#379BE8",
+    "skyHorizon": "#CDEFFF",
+    "inkHex": "#1F1A16",
+    "accentHex": "#F2C94C",
+    "groundHex": "#D9CBB3"
+  },
+  "shots": [
+    {
+      "shotIndex": 0,
+      "startFrame": 0,
+      "endFrame": 96,
+      "beatSummary": "Hero opens mid-action dashing past moving walkway",
+      "spokenText": "Airports secretly stretch your walk to mute your complaints.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "HERO_OBJECT_MACRO_INSERT",
+      "transitionIn": "hard_cut",
+      "transitionOut": "whip_pan_left",
+      "transitionFrames": 10,
+      "bgmMood": "curiosity_plucky",
+      "bgmEnergy": 0.8,
+      "hudCallout": "THE AIRPORT WALK TRICK",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "shock",
+          "pose": "idle",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facingYaw": 0,
+          "scale": 1,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "sign"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "factory_conveyor",
+          "position": [
+            0,
+            0,
+            -3
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#C98A4B",
+          "animation": "spring_pop"
+        },
+        {
+          "id": "obj_2",
+          "kind": "wooden_barrel",
+          "position": [
+            -3.5,
+            0,
+            -2
+          ],
+          "rotationY": 0.5,
+          "scale": 1,
+          "colorHex": "#8C6239",
+          "animation": "none"
+        },
+        {
+          "id": "obj_3",
+          "kind": "street_lamp",
+          "position": [
+            4,
+            0,
+            -4
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#1F1A16",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 2,
+          "sfxName": "whoosh",
+          "volume": 0.6
+        },
+        {
+          "frameOffset": 85,
+          "sfxName": "pop",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "shotIndex": 1,
+      "startFrame": 96,
+      "endFrame": 201,
+      "beatSummary": "Explaining the giant loop design concept",
+      "spokenText": "That giant loop isn't bad design. It's a psychological cooldown.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "ESTABLISHING_WIDE",
+      "transitionIn": "whip_pan_left",
+      "transitionOut": "zoom_punch_in",
+      "transitionFrames": 12,
+      "bgmMood": "suspense_tension",
+      "bgmEnergy": 0.65,
+      "hudCallout": "PSYCHOLOGICAL COOLDOWN",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "curious",
+          "pose": "arms_wide",
+          "position": [
+            0,
+            0,
+            -1
+          ],
+          "facingYaw": 0.2,
+          "scale": 1,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "chalkboard_easel",
+          "position": [
+            2,
+            0,
+            -2.5
+          ],
+          "rotationY": -0.3,
+          "scale": 1,
+          "colorHex": "#2E3B4E",
+          "animation": "bob"
+        },
+        {
+          "id": "obj_2",
+          "kind": "bush_cluster",
+          "position": [
+            -5,
+            0,
+            -4
+          ],
+          "rotationY": 0,
+          "scale": 1.2,
+          "colorHex": "#4A7C59",
+          "animation": "none"
+        },
+        {
+          "id": "obj_3",
+          "kind": "wooden_cart",
+          "position": [
+            -2,
+            0,
+            -3
+          ],
+          "rotationY": 0.1,
+          "scale": 0.9,
+          "colorHex": "#A0522D",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 10,
+          "sfxName": "ding",
+          "volume": 0.5
+        },
+        {
+          "frameOffset": 95,
+          "sfxName": "whoosh",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "shotIndex": 2,
+      "startFrame": 201,
+      "endFrame": 274,
+      "beatSummary": "Showing flight fatigue and snack rage",
+      "spokenText": "After a cramped flight, you're tired, hungry, and one delayed snack away from exploding.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "PROTAGONIST_MCU",
+      "transitionIn": "zoom_punch_in",
+      "transitionOut": "camera_glide",
+      "transitionFrames": 15,
+      "bgmMood": "dramatic_riser",
+      "bgmEnergy": 0.85,
+      "hudCallout": "SNACK RAGE WARNING",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "pained",
+          "pose": "idle",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facingYaw": 0,
+          "scale": 1.1,
+          "shirtColor": "#B8322A",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "market_stall",
+          "position": [
+            3.5,
+            0,
+            -4
+          ],
+          "rotationY": -0.5,
+          "scale": 1,
+          "colorHex": "#F2C94C",
+          "animation": "none"
+        },
+        {
+          "id": "obj_2",
+          "kind": "wooden_barrel",
+          "position": [
+            -3.5,
+            0,
+            -2.5
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#8C6239",
+          "animation": "shake"
+        },
+        {
+          "id": "obj_3",
+          "kind": "lightbulb_float",
+          "position": [
+            0,
+            2.5,
+            -1
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#F2C94C",
+          "animation": "bob"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 20,
+          "sfxName": "electric_hum",
+          "volume": 0.4
+        },
+        {
+          "frameOffset": 72,
+          "sfxName": "impact_boom",
+          "volume": 0.7
+        }
+      ]
+    },
+    {
+      "shotIndex": 3,
+      "startFrame": 274,
+      "endFrame": 404,
+      "beatSummary": "Forced walk past shiny bright distractions",
+      "spokenText": "So airports force a long, winding walk past shops, signs, and bright distractions.",
+      "atmosphere": "golden_evening",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "SIDE_BY_SIDE_COMPARISON",
+      "transitionIn": "camera_glide",
+      "transitionOut": "zoom_punch_in",
+      "transitionFrames": 12,
+      "bgmMood": "curiosity_plucky",
+      "bgmEnergy": 0.7,
+      "hudCallout": "SHINY DISTRACTIONS",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "happy",
+          "pose": "point",
+          "position": [
+            -1.5,
+            0,
+            0
+          ],
+          "facingYaw": 0.3,
+          "scale": 1,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "coin"
+        },
+        {
+          "id": "char_2",
+          "name": "Bystander",
+          "archetype": "bystander",
+          "expression": "curious",
+          "pose": "arms_wide",
+          "position": [
+            1.5,
+            0,
+            0
+          ],
+          "facingYaw": -0.3,
+          "scale": 1,
+          "shirtColor": "#F2C94C",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "market_stall",
+          "position": [
+            0,
+            0,
+            -4.5
+          ],
+          "rotationY": 0,
+          "scale": 1.2,
+          "colorHex": "#C98A4B",
+          "animation": "none"
+        },
+        {
+          "id": "obj_2",
+          "kind": "coin_pile",
+          "position": [
+            1.2,
+            0,
+            -1.5
+          ],
+          "rotationY": 0.2,
+          "scale": 1,
+          "colorHex": "#F2C94C",
+          "animation": "spring_pop"
+        },
+        {
+          "id": "obj_3",
+          "kind": "street_lamp",
+          "position": [
+            -4,
+            0,
+            -3
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#1F1A16",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 15,
+          "sfxName": "shimmer_chime",
+          "volume": 0.5
+        },
+        {
+          "frameOffset": 120,
+          "sfxName": "pop",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "shotIndex": 4,
+      "startFrame": 404,
+      "endFrame": 474,
+      "beatSummary": "Meme punchline wallet pain reaction",
+      "spokenText": "Your brain cools down while your wallet heats up.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "MEME_DEADPAN_ZOOM",
+      "transitionIn": "zoom_punch_in",
+      "transitionOut": "whip_pan_right",
+      "transitionFrames": 8,
+      "bgmMood": "silence_punchline",
+      "bgmEnergy": 0.9,
+      "hudCallout": "WALLET IN PAIN",
+      "isMemePunchline": true,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "deadpan",
+          "pose": "idle",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facingYaw": 0,
+          "scale": 1.2,
+          "shirtColor": "#B8322A",
+          "propInHand": "coin"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "coin_pile",
+          "position": [
+            0,
+            0,
+            -1
+          ],
+          "rotationY": 0,
+          "scale": 1.5,
+          "colorHex": "#F2C94C",
+          "animation": "spring_pop"
+        },
+        {
+          "id": "obj_2",
+          "kind": "trophy_pedestal",
+          "position": [
+            0,
+            0,
+            -3
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#C98A4B",
+          "animation": "none"
+        },
+        {
+          "id": "obj_3",
+          "kind": "wooden_barrel",
+          "position": [
+            -3,
+            0,
+            -2
+          ],
+          "rotationY": 0.3,
+          "scale": 1,
+          "colorHex": "#8C6239",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 2,
+          "sfxName": "pop",
+          "volume": 0.8
+        },
+        {
+          "frameOffset": 69,
+          "sfxName": "vine_boom",
+          "volume": 0.8
+        }
+      ]
+    },
+    {
+      "shotIndex": 5,
+      "startFrame": 474,
+      "endFrame": 681,
+      "beatSummary": "Downstairs luggage sorting and judging",
+      "spokenText": "Meanwhile, downstairs, your luggage is still being unloaded, sorted, and judged.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "CUTAWAY_CROSS_SECTION",
+      "transitionIn": "whip_pan_right",
+      "transitionOut": "camera_glide",
+      "transitionFrames": 12,
+      "bgmMood": "suspense_tension",
+      "bgmEnergy": 0.6,
+      "hudCallout": "LUGGAGE JUDGMENT ZONE",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Bystander",
+          "archetype": "rich_monocle",
+          "expression": "stern",
+          "pose": "point",
+          "position": [
+            0,
+            0,
+            -1
+          ],
+          "facingYaw": 0,
+          "scale": 1,
+          "shirtColor": "#1F1A16",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "factory_conveyor",
+          "position": [
+            0,
+            0,
+            -3
+          ],
+          "rotationY": 0,
+          "scale": 1.2,
+          "colorHex": "#3A9FE8",
+          "animation": "spring_pop"
+        },
+        {
+          "id": "obj_2",
+          "kind": "scale_balance",
+          "position": [
+            2.5,
+            0,
+            -2
+          ],
+          "rotationY": -0.2,
+          "scale": 1,
+          "colorHex": "#F2C94C",
+          "animation": "bob"
+        },
+        {
+          "id": "obj_3",
+          "kind": "wooden_cart",
+          "position": [
+            -3,
+            0,
+            -2.5
+          ],
+          "rotationY": 0.4,
+          "scale": 1,
+          "colorHex": "#A0522D",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 10,
+          "sfxName": "whoosh",
+          "volume": 0.5
+        },
+        {
+          "frameOffset": 110,
+          "sfxName": "pop",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "shotIndex": 6,
+      "startFrame": 681,
+      "endFrame": 793,
+      "beatSummary": "Standing angry at an empty carousel",
+      "spokenText": "If you arrived instantly, you'd just stand angry at an empty carousel.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "BYSTANDER_REACTION",
+      "transitionIn": "camera_glide",
+      "transitionOut": "zoom_punch_in",
+      "transitionFrames": 10,
+      "bgmMood": "curiosity_plucky",
+      "bgmEnergy": 0.65,
+      "hudCallout": "EMPTY CAROUSEL RAGE",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "shock",
+          "pose": "idle",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facingYaw": 0,
+          "scale": 1,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "factory_conveyor",
+          "position": [
+            0,
+            0,
+            -3
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#C98A4B",
+          "animation": "none"
+        },
+        {
+          "id": "obj_2",
+          "kind": "wooden_barrel",
+          "position": [
+            -3,
+            0,
+            -2
+          ],
+          "rotationY": 0.1,
+          "scale": 1,
+          "colorHex": "#8C6239",
+          "animation": "shake"
+        },
+        {
+          "id": "obj_3",
+          "kind": "street_lamp",
+          "position": [
+            3.5,
+            0,
+            -4
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#1F1A16",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 15,
+          "sfxName": "crickets",
+          "volume": 0.5
+        },
+        {
+          "frameOffset": 100,
+          "sfxName": "whoosh",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "shotIndex": 7,
+      "startFrame": 793,
+      "endFrame": 926,
+      "beatSummary": "Syncing arrival with bag and spreading crowds",
+      "spokenText": "The loop syncs your arrival with your bag, and spreads crowds so nobody stampedes.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "HIGH_ANGLE_OVERVIEW",
+      "transitionIn": "zoom_punch_in",
+      "transitionOut": "whip_pan_left",
+      "transitionFrames": 12,
+      "bgmMood": "dramatic_riser",
+      "bgmEnergy": 0.75,
+      "hudCallout": "CROWD MANAGEMENT",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "happy",
+          "pose": "idle",
+          "position": [
+            -2,
+            0,
+            -1
+          ],
+          "facingYaw": 0.4,
+          "scale": 1,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "coin"
+        },
+        {
+          "id": "char_2",
+          "name": "Bystander",
+          "archetype": "bystander",
+          "expression": "neutral",
+          "pose": "walk",
+          "position": [
+            2,
+            0,
+            -2
+          ],
+          "facingYaw": -0.4,
+          "scale": 1,
+          "shirtColor": "#F2C94C",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "mechanism_gears",
+          "position": [
+            0,
+            0,
+            -4
+          ],
+          "rotationY": 0,
+          "scale": 1.2,
+          "colorHex": "#C98A4B",
+          "animation": "spring_pop"
+        },
+        {
+          "id": "obj_2",
+          "kind": "wooden_cart",
+          "position": [
+            0,
+            0,
+            -2
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#A0522D",
+          "animation": "none"
+        },
+        {
+          "id": "obj_3",
+          "kind": "bush_cluster",
+          "position": [
+            -4.5,
+            0,
+            -5
+          ],
+          "rotationY": 0.2,
+          "scale": 1,
+          "colorHex": "#4A7C59",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 10,
+          "sfxName": "ding",
+          "volume": 0.5
+        },
+        {
+          "frameOffset": 120,
+          "sfxName": "whoosh",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "shotIndex": 8,
+      "startFrame": 926,
+      "endFrame": 1028,
+      "beatSummary": "Meme punchline free cardio upgrade reaction",
+      "spokenText": "Your luggage isn't slow, your cardio just got upgraded for free.",
+      "atmosphere": "warm_day",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "MEME_DEADPAN_ZOOM",
+      "transitionIn": "whip_pan_left",
+      "transitionOut": "zoom_punch_out",
+      "transitionFrames": 10,
+      "bgmMood": "comic_meme",
+      "bgmEnergy": 0.9,
+      "hudCallout": "FREE CARDIO UPGRADE",
+      "isMemePunchline": true,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "smug_meme",
+          "pose": "arms_wide",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facingYaw": 0,
+          "scale": 1.2,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "trophy_pedestal",
+          "position": [
+            0,
+            0,
+            -2
+          ],
+          "rotationY": 0,
+          "scale": 1.2,
+          "colorHex": "#F2C94C",
+          "animation": "spring_pop"
+        },
+        {
+          "id": "obj_2",
+          "kind": "wooden_barrel",
+          "position": [
+            -3.5,
+            0,
+            -2.5
+          ],
+          "rotationY": 0.2,
+          "scale": 1,
+          "colorHex": "#8C6239",
+          "animation": "none"
+        },
+        {
+          "id": "obj_3",
+          "kind": "lightbulb_float",
+          "position": [
+            0,
+            2.5,
+            -1
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#F2C94C",
+          "animation": "bob"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 5,
+          "sfxName": "vine_boom",
+          "volume": 0.8
+        },
+        {
+          "frameOffset": 90,
+          "sfxName": "cartoon_boing",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "shotIndex": 9,
+      "startFrame": 1028,
+      "endFrame": 1142,
+      "beatSummary": "Final epic payoff of airport management philosophy",
+      "spokenText": "So next time you loop, smile... you're not lost, you're being managed.",
+      "atmosphere": "golden_evening",
+      "groundStyle": "cobblestone_village",
+      "whoseViewAndCamera": "PAYOFF_WIDE",
+      "transitionIn": "zoom_punch_out",
+      "transitionOut": "hard_cut",
+      "transitionFrames": 12,
+      "bgmMood": "epic_payoff",
+      "bgmEnergy": 0.95,
+      "hudCallout": "YOU ARE BEING MANAGED",
+      "isMemePunchline": false,
+      "castInShot": [
+        {
+          "id": "char_1",
+          "name": "Traveler",
+          "archetype": "male_protagonist",
+          "expression": "happy",
+          "pose": "arms_wide",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "facingYaw": 0,
+          "scale": 1.1,
+          "shirtColor": "#3A9FE8",
+          "propInHand": "coin"
+        },
+        {
+          "id": "char_2",
+          "name": "Rich Monocle",
+          "archetype": "rich_monocle",
+          "expression": "smug_meme",
+          "pose": "point",
+          "position": [
+            3,
+            0,
+            -1.5
+          ],
+          "facingYaw": -0.5,
+          "scale": 1,
+          "shirtColor": "#1F1A16",
+          "propInHand": "none"
+        }
+      ],
+      "objectsAndProps": [
+        {
+          "id": "obj_1",
+          "kind": "village_house",
+          "position": [
+            -5,
+            0,
+            -6
+          ],
+          "rotationY": 0.3,
+          "scale": 1.2,
+          "colorHex": "#F5E6C8",
+          "secondaryHex": "#B8322A",
+          "animation": "none"
+        },
+        {
+          "id": "obj_2",
+          "kind": "clock_tower",
+          "position": [
+            0,
+            0,
+            -8
+          ],
+          "rotationY": 0,
+          "scale": 1.3,
+          "colorHex": "#C98A4B",
+          "animation": "none"
+        },
+        {
+          "id": "obj_3",
+          "kind": "street_lamp",
+          "position": [
+            -2.5,
+            0,
+            -3
+          ],
+          "rotationY": 0,
+          "scale": 1,
+          "colorHex": "#1F1A16",
+          "animation": "none"
+        }
+      ],
+      "sfxCues": [
+        {
+          "frameOffset": 10,
+          "sfxName": "ding",
+          "volume": 0.7
+        },
+        {
+          "frameOffset": 100,
+          "sfxName": "shimmer_chime",
+          "volume": 0.8
+        }
+      ]
+    }
+  ],
+  "styleBlueprintId": "style_mxovi0j3"
+}
